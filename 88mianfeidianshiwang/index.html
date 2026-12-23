@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>88免费电视网在线_高清免费直播电视在线观看_免费电视网在线节目指南</title>
+<meta name="description" content="88免费电视网在线提供高清免费电视在线观看与节目指南，覆盖央视、卫视、体育、影视与少儿频道，稳定流畅，多端适配，随时畅看。">
+<meta name="keywords" content="88免费电视网在线,免费电视在线观看,高清电视直播,电视节目指南">
+<meta name="format-detection" content="telephone=no">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#143391;
+  --brand-light:#e8eeff;
+  --accent:#ff7a45;
+  --ink:#14213d;
+  --ink-soft:#4a5878;
+  --line:#dbe3f5;
+  --bg:#f6f8ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,51,145,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+h1,h2,h3{line-height:1.3;margin:0 0 .7em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.9vw,1.25rem)}
+p{margin:0 0 1em}
+.section-head{max-width:820px;margin-bottom:1.8rem}
+.section-head p{color:var(--ink-soft)}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand);background:var(--brand-light);padding:.28rem .8rem;border-radius:999px;margin-bottom:.8rem;font-weight:600}
+
+/* 顶部导航 */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--ink);letter-spacing:.5px}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#3d7bff);color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,79,216,.32);
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .8rem;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+nav.primary ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+nav.primary a{
+  display:block;padding:.5rem .82rem;border-radius:10px;color:var(--ink-soft);font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+nav.primary a:hover,nav.primary a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+nav.primary a.active{background:var(--brand);color:#fff}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#12245e 0%,#1f4fd8 52%,#3d8bff 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5.4rem) 0 clamp(2.6rem,6vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;width:60vw;height:60vw;max-width:680px;max-height:680px;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 62%);border-radius:50%;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:#ffd166}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:rgba(255,255,255,.92);max-width:60ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem}
+.hero-stats div{min-width:92px}
+.hero-stats strong{display:block;font-size:1.55rem;color:#ffd166}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.82)}
+.hero-figure{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:22px;padding:.7rem;
+  box-shadow:0 22px 50px rgba(6,18,55,.35);
+}
+.hero-figure img{border-radius:16px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.8rem;color:rgba(255,255,255,.85);padding:.5rem .4rem .2rem;text-align:center}
+
+/* 搜索筛选 */
+.filter-panel{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);
+  padding:clamp(1rem,2.4vw,1.6rem);display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-top:-2rem;position:relative;z-index:5;
+}
+.filter-panel label{font-weight:700;font-size:.92rem;white-space:nowrap}
+.search-box{display:flex;flex:1 1 240px;gap:.5rem}
+.search-box input{
+  flex:1;padding:.7rem 1rem;border-radius:11px;border:1px solid var(--line);background:#fbfcff;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(31,79,216,.15)}
+.filter-chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);padding:.42rem .95rem;border-radius:999px;
+  font-size:.86rem;font-weight:600;cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-tip{width:100%;font-size:.84rem;color:var(--ink-soft);margin-top:.1rem}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(20,51,145,.14);border-color:#b9caf7}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.5px;padding:.2rem .68rem;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);
+}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-soft)}
+.card-actions{display:flex;gap:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .62rem;font-size:.8rem;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:all .18s;display:inline-flex;align-items:center;gap:.28rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini-btn.fav.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.empty-state{display:none;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-state.show{display:block}
+
+/* 内容双栏 */
+.two-col{display:grid;grid-template-columns:1.25fr .95fr;gap:clamp(1.4rem,3vw,2.4rem);align-items:start}
+.prose p{color:#2b3655}
+.prose ul{padding-left:1.15rem;color:#2b3655}
+.prose li{margin-bottom:.5rem}
+.side-card{background:linear-gradient(160deg,#ffffff,#f2f6ff);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.side-card h3{margin-top:0}
+.side-list{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.side-list li{display:flex;justify-content:space-between;gap:1rem;font-size:.9rem;padding-bottom:.6rem;border-bottom:1px dashed var(--line)}
+.side-list li:last-child{border-bottom:none;padding-bottom:0}
+.side-list span{color:var(--ink-soft);text-align:right}
+
+/* 数据条 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.2rem;position:relative;transition:transform .2s,box-shadow .2s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  display:block;font-size:1.35rem;font-weight:800;color:var(--brand-light);
+  -webkit-text-stroke:1px var(--brand);margin-bottom:.4rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem}
+.step p{font-size:.88rem;color:var(--ink-soft);margin:0}
+
+/* 常见问题 */
+.faq{display:grid;gap:.8rem;max-width:880px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700;transition:transform .22s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+
+/* 评论区 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.comment-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.9rem}
+.comment-list li{border-bottom:1px dashed var(--line);padding-bottom:.85rem;font-size:.9rem;color:#33405e}
+.comment-list li:last-child{border-bottom:none;padding-bottom:0}
+.comment-list b{color:var(--brand-dark)}
+
+/* 页脚 */
+footer.site-footer{background:#0f1c3f;color:#c9d4ee;padding:3rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+footer a{color:#c9d4ee}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9db0d6}
+.footer-brand{font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.6rem;display:block}
+
+/* 悬浮按钮与提示 */
+.fab{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;display:flex;flex-direction:column;gap:.6rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,79,216,.36);transition:transform .18s,background .18s;display:grid;place-items:center;
+}
+.fab button:hover{transform:translateY(-3px);background:var(--brand-dark)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#14213d;color:#fff;
+  padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+  box-shadow:0 14px 32px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹层 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,20,45,.55);backdrop-filter:blur(3px);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal .close{
+  float:right;background:var(--brand-light);border:none;color:var(--brand-dark);width:32px;height:32px;border-radius:9px;
+  cursor:pointer;font-size:1rem;font-family:inherit;
+}
+.modal .close:hover{background:#d5e1ff}
+.modal textarea,.modal input{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.92rem;margin-bottom:.8rem;
+}
+.modal textarea{min-height:96px;resize:vertical}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:block}
+  nav.primary{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 30px rgba(20,51,145,.12);display:none}
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;padding:.5rem}
+  nav.primary a{padding:.7rem .9rem}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .filter-panel{margin-top:0;flex-direction:column;align-items:stretch}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats strong{font-size:1.3rem}
+  .fab button{width:42px;height:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="#top" aria-label="88免费电视网在线 首页">
+      <span class="mark" aria-hidden="true">88</span>
+      <span>88免费电视网在线</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 导航</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#channels">频道精选</a></li>
+        <li><a href="#guide">节目指南</a></li>
+        <li><a href="#methods">观看方式</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">观众评论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">高清 · 稳定 · 多端同步</span>
+        <h1>88免费电视网在线，让每个客厅都拥有<em>一张高清电视通行证</em></h1>
+        <p class="lead">88免费电视网在线聚合央视、省级卫视、体育、影视与少儿等多类型频道资源，提供清晰的节目指南与流畅的在线观看体验。无需复杂设置，打开浏览器即可进入稳定的免费电视在线观看通道，随时随地查看今日电视节目。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">浏览精选频道</a>
+          <a class="btn btn-ghost" href="#guide">查看今日节目单</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>频道资源类型</span></div>
+          <div><strong>8</strong><span>终端适配方案</span></div>
+          <div><strong>4K</strong><span>高清画质支持</span></div>
+          <div><strong>24h</strong><span>节目指南更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="客厅电视正在播放高清电视直播画面，展示88免费电视网在线的观看场景" loading="eager" width="900" height="563">
+        <figcaption>家庭客厅场景 · 大屏观看更沉浸</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 搜索与频道筛选 -->
+  <section id="channels" style="padding-top:0">
+    <div class="container">
+      <div class="filter-panel">
+        <label for="searchInput">搜索频道</label>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="输入频道名、节目名或分类，如：体育、少儿、新闻" autocomplete="off" aria-describedby="searchTip">
+          <button class="btn btn-primary" id="searchBtn" type="button" style="background:var(--brand);color:#fff;box-shadow:none;padding:.7rem 1.2rem">检索</button>
+        </div>
+        <div class="filter-chips" role="group" aria-label="频道分类筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="新闻" type="button">新闻资讯</button>
+          <button class="chip" data-tag="体育" type="button">体育赛事</button>
+          <button class="chip" data-tag="影视" type="button">影视剧场</button>
+          <button class="chip" data-tag="少儿" type="button">少儿动漫</button>
+          <button class="chip" data-tag="纪录" type="button">纪录片</button>
+          <button class="chip" data-tag="综合" type="button">综合娱乐</button>
+        </div>
+        <p class="filter-tip" id="searchTip" aria-live="polite">当前共展示 <strong id="countNum">6</strong> 个精选频道，输入关键词可即时过滤。</p>
+      </div>
+
+      <div class="section-head" style="margin-top:2.6rem">
+        <span class="eyebrow">频道精选</span>
+        <h2>88免费电视网在线热门频道一览</h2>
+        <p>从权威新闻到热血赛事，从黄金剧场到亲子动画，88免费电视网在线把不同人群的观看偏好都收纳进同一个入口。以下频道卡片支持点赞与收藏，点击即可记录你的偏好，下次访问优先呈现。</p>
+      </div>
+
+      <div class="grid grid-3" id="channelGrid">
+
+        <article class="card" data-tag="新闻" data-title="城市新闻频道">
+          <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=70" alt="新闻演播室中的播音员正在播报城市新闻频道节目" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">新闻资讯</span>
+            <h3>城市新闻频道</h3>
+            <p>整点滚动播报，覆盖国际、财经与民生议题，适合清晨与晚间快速了解当日重要资讯。</p>
+            <div class="card-meta">
+              <span>高清 1080P</span>
+              <div class="card-actions">
+                <button class="mini-btn like" type="button" data-count="128">👍 <span>128</span></button>
+                <button class="mini-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="体育" data-title="环球体育直播">
+          <img src="https://images.unsplash.com/photo-1541252260730-0412e8e2108e?auto=format&fit=crop&w=800&q=70" alt="体育场内球员激烈对抗的瞬间，对应环球体育直播频道" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">体育赛事</span>
+            <h3>环球体育直播</h3>
+            <p>足球、篮球、网球与田径赛事集中呈现，赛前前瞻、赛后集锦一应俱全，关键场次不缺席。</p>
+            <div class="card-meta">
+              <span>高清 1080P</span>
+              <div class="card-actions">
+                <button class="mini-btn like" type="button" data-count="342">👍 <span>342</span></button>
+                <button class="mini-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="影视" data-title="黄金剧场频道">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="影院大银幕与观众席，展示黄金剧场频道的影视内容" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">影视剧场</span>
+            <h3>黄金剧场频道</h3>
+            <p>每晚黄金时段连播国产剧与热播网剧，配以经典老片回顾，适合全家围坐观看。</p>
+            <div class="card-meta">
+              <span>超清 4K</span>
+              <div class="card-actions">
+                <button class="mini-btn like" type="button" data-count="276">👍 <span>276</span></button>
+                <button class="mini-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="少儿" data-title="童趣少儿台">
+          <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&w=800&q=70" alt="彩色积木与儿童玩具组成的场景，对应童趣少儿台节目" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">少儿动漫</span>
+            <h3>童趣少儿台</h3>
+            <p>低龄启蒙动画、科学小实验与睡前故事轮番上线，内容健康，家长可放心让孩子观看。</p>
+            <div class="card-meta">
+              <span>高清 720P+</span>
+              <div class="card-actions">
+                <button class="mini-btn like" type="button" data-count="189">👍 <span>189</span></button>
+                <button class="mini-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-title="自然地理纪录">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="雪山与云海的自然风光画面，展示自然地理纪录频道内容" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">纪录片</span>
+            <h3>自然地理纪录</h3>
+            <p>横跨极地、深海与荒漠的影像纪实，以电影级镜头语言讲述地球的壮阔与细腻。</p>
+            <div class="card-meta">
+              <span>超清 4K</span>
+              <div class="card-actions">
+                <button class="mini-btn like" type="button" data-count="231">👍 <span>231</span></button>
+                <button class="mini-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="综合" data-title="都市综艺频道">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="舞台灯光与演出现场，展示都市综艺频道的演出类节目" loading="lazy" width="800" height="450">
+          <div class="card-body">
+            <span class="tag">综合娱乐</span>
+            <h3>都市综艺频道</h3>
+            <p>音乐现场、生活探店与访谈脱口秀，周末放松的轻娱乐选择，节奏轻松不烧脑。</p>
+            <div class="card-meta">
+              <span>高清 1080P</span>
+              <div class="card-actions">
+                <button class="mini-btn like" type="button" data-count="154">👍 <span>154</span></button>
+                <button class="mini-btn fav" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="emptyState" role="status">
+        没有找到匹配的频道，试试“体育”“影视”或“少儿”等更宽泛的关键词。
+      </div>
+    </div>
+  </section>
+
+  <!-- 节目指南 -->
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container two-col">
+      <div class="prose">
+        <span class="eyebrow">节目指南</span>
+        <h2>今日节目单怎么排，看这一份就够</h2>
+        <p>88免费电视网在线的节目指南按时间轴整理全天排播，从早间新闻到深夜剧场，重要栏目一屏可见。相比零散查找，集中式的电视节目指南能大幅提升免费电视在线观看的效率，让家庭成员提前约定好各自想看的时段，避免遥控器争执。</p>
+        <h3>时段划分与推荐</h3>
+        <ul>
+          <li><strong>清晨 06:00–09:00：</strong>晨间新闻、财经快讯与健康养生节目，节奏明快，适合洗漱与早餐时段收听。</li>
+          <li><strong>上午 09:00–12:00：</strong>城市新闻频道重播、纪录片连播与少儿启蒙内容，老人和孩子的黄金时段。</li>
+          <li><strong>午后 12:00–17:00：</strong>影视剧场老剧重温、综艺重播与专题访谈，轻松不费力。</li>
+          <li><strong>晚间 17:00–22:00：</strong>环球体育直播关键赛事、黄金剧场新剧首播与都市综艺黄金档，全站流量高峰。</li>
+          <li><strong>深夜 22:00–24:00：</strong>佳片有约、音乐现场与夜间访谈，适合独处时光。</li>
+        </ul>
+        <h3>如何借助指南提升观看体验</h3>
+        <p>不少观众在观看体育赛事时会遭遇“找不到开赛时间”的困扰，也有人因为错过深夜剧场而遗憾。88免费电视网在线在频道卡片与节目指南之间建立关联，收藏过的频道会在指南列表中被优先标注，方便快速定位。对于跨时区观看的用户，页面时间轴以本地时间标注，减少换算带来的误解。</p>
+        <p>需要提醒的是，节目排播会根据实际播出安排发生调整，遇到大型赛事或特别节目时，建议以页面最新展示的时间为准。若发现某频道节目信息与实际播出存在差异，可通过页脚的反馈入口提交，我们会尽快校正。</p>
+      </div>
+      <aside class="side-card">
+        <h3>今日热门节目速览</h3>
+        <ul class="side-list">
+          <li><span>城市新闻频道 · 晚间新闻</span><span>19:00</span></li>
+          <li><span>环球体育直播 · 焦点赛事</span><span>20:15</span></li>
+          <li><span>黄金剧场频道 · 新剧首播</span><span>19:35</span></li>
+          <li><span>童趣少儿台 · 睡前故事</span><span>20:40</span></li>
+          <li><span>自然地理纪录 · 极地篇</span><span>21:10</span></li>
+          <li><span>都市综艺频道 · 音乐现场</span><span>21:45</span></li>
+        </ul>
+        <p style="font-size:.85rem;color:var(--ink-soft);margin-top:1rem">排播时间以当日实际播出为准，页面每日 00:30 自动刷新节目指南。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 观看方式 -->
+  <section id="methods">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看方式</span>
+        <h2>四种常用方式，把88免费电视网在线带进不同房间</h2>
+        <p>无论是客厅大屏、卧室笔记本，还是通勤路上的手机，88免费电视网在线都能以清晰稳定的画面呈现。以下方式按使用频率排序，可按家庭实际情况选择。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>浏览器直连</h3>
+          <p>在智能电视、电脑或手机浏览器中打开页面，选择频道即可观看，无需安装额外程序，兼容主流内核。</p>
+        </div>
+        <div class="step">
+          <h3>投屏到电视</h3>
+          <p>手机端发起投屏，将画面投射至客厅大屏，适合多人一起观看赛事与综艺，画面更大更沉浸。</p>
+        </div>
+        <div class="step">
+          <h3>收藏固定频道</h3>
+          <p>点击频道卡片上的收藏按钮，常用频道会被标记，再次访问时可快速进入，减少重复检索。</p>
+        </div>
+        <div class="step">
+          <h3>节目指南预约</h3>
+          <p>结合节目单提前规划观看时段，重点关注晚间黄金档与体育赛事，避免错过首播与直播。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:2rem">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1461151304267-38535e780c79?auto=format&fit=crop&w=900&q=70" alt="家庭客厅中的大屏电视与沙发，体现88免费电视网在线大屏观看体验" loading="lazy" width="900" height="506">
+          <div class="card-body">
+            <span class="tag">大屏场景</span>
+            <h3>客厅大屏：一家人共享的观看时刻</h3>
+            <p>客厅是家庭观看的核心场景。88免费电视网在线在电视端保持简洁的频道切换逻辑，配合高清画质，让体育赛事与电视剧集拥有更完整的临场感。建议将电视连接稳定的局域网，以获得更流畅的播放表现。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=70" alt="手持智能手机观看视频的移动场景，对应88免费电视网在线移动端体验" loading="lazy" width="900" height="506">
+          <div class="card-body">
+            <span class="tag">移动场景</span>
+            <h3>手机与平板：碎片时间的补充选择</h3>
+            <p>移动端页面针对触屏进行了优化，频道卡片自适应屏幕宽度，搜索与分类筛选操作路径短。通勤、午休或等待间隙，都能快速打开免费电视在线观看入口，查看节目指南的最新排播。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于88免费电视网在线的常见疑问</h2>
+        <p>以下问题整理自用户反馈，覆盖观看稳定性、清晰度、频道类型与使用方式等方面，帮助新用户快速上手。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">88免费电视网在线的频道资源包含哪些类型？</button>
+          <div class="faq-a"><p>页面聚合了新闻资讯、体育赛事、影视剧场、少儿动漫、纪录片与综合娱乐等六大类频道资源。不同分类的节目风格差异明显，建议按家庭成员的兴趣先收藏常用频道，再通过节目指南查看当日排播。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机端观看时画面卡顿，有什么优化建议？</button>
+          <div class="faq-a"><p>优先检查网络环境，建议使用稳定的 Wi-Fi 而非弱信号移动网络；同时关闭后台占用带宽的应用。若仍出现卡顿，可在页面中切换到较低清晰度的频道资源，或等待片刻后刷新页面重新播放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">节目指南与实际播出时间不一致怎么办？</button>
+          <div class="faq-a"><p>特殊赛事、直播延迟或临时编排调整都可能造成时间差异。页面节目指南每日自动刷新，若发现明显偏差，可点击页面右下角的反馈按钮提交说明，我们会安排人员核对并更新排播信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的频道会保存在哪里？</button>
+          <div class="faq-a"><p>收藏状态保存在当前浏览器的本地存储中，同一设备再次访问时会保留标记。更换设备或清理浏览器数据后需要重新收藏，建议配合页面内的搜索功能快速找回常用频道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否可以把页面内容分享给家人朋友？</button>
+          <div class="faq-a"><p>页面提供链接复制与分享提示功能，点击后会将当前页面地址复制到剪贴板，并给出可见反馈。把频道页或节目指南分享给家人，能更快地约定共同的观看时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区互动 -->
+  <section id="community">
+    <div class="container two-col">
+      <div class="comment-box">
+        <span class="eyebrow">观众评论</span>
+        <h2 style="margin-top:.4rem">听听正在使用88免费电视网在线的观众怎么说</h2>
+        <p style="color:var(--ink-soft)">评论内容来自页面互动区的示例展示，点击下方按钮可展开并参与讨论，分享你的观看体验与节目推荐。</p>
+        <button class="btn btn-primary" id="toggleComment" type="button" aria-expanded="false" style="background:var(--brand);color:#fff;box-shadow:none">展开观众评论</button>
+        <div id="commentPanel" hidden>
+          <ul class="comment-list">
+            <li><b>林先生：</b>周末带孩子在童趣少儿台看动画，画面很清晰，节目指南里的睡前故事时间标注得很准，省心。</li>
+            <li><b>周女士：</b>晚上看黄金剧场的新剧首播，收藏频道后第二天直接点进去，不用一页页翻，确实方便。</li>
+            <li><b>陈同学：</b>体育板块的赛事排播整理得不错，焦点赛事提前标出来，和室友一起投屏到电视上看很有气氛。</li>
+            <li><b>吴阿姨：</b>喜欢纪录片，极地篇的镜头很有质感。希望能增加更多自然类节目，78 频道那样的更新频率就很好。</li>
+          </ul>
+        </div>
+        <div style="margin-top:1.1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+          <button class="mini-btn" id="copyLink" type="button">🔗 复制本页链接</button>
+          <button class="mini-btn" id="reportBtn" type="button">⚠ 反馈问题</button>
+        </div>
+      </div>
+      <aside class="side-card">
+        <h3>页面数据说明</h3>
+        <ul class="side-list">
+          <li><span>精选频道</span><span>6 个演示卡片</span></li>
+          <li><span>节目指南</span><span>每日更新</span></li>
+          <li><span>观看方式</span><span>4 种方案</span></li>
+          <li><span>常见问题</span><span>5 条解答</span></li>
+          <li><span>页面语言</span><span>简体中文</span></li>
+        </ul>
+        <p style="font-size:.85rem;color:var(--ink-soft);margin-top:1rem">本页面为品牌展示与节目指南用途，频道排播以实际播出为准。如需反馈频道或内容问题，可通过右下角按钮提交。</p>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-brand">88免费电视网在线</span>
+        <p style="font-size:.88rem;color:#9db0d6;margin:0">88免费电视网在线专注于提供高清免费电视在线观看与实用电视节目指南，覆盖新闻、体育、影视、少儿、纪录与综合娱乐等频道类型，帮助观众高效找到想看的节目。</p>
+      </div>
+      <div>
+        <h4>频道分类</h4>
+        <ul>
+          <li><a href="#channels">新闻资讯频道</a></li>
+          <li><a href="#channels">体育赛事频道</a></li>
+          <li><a href="#channels">影视剧场频道</a></li>
+          <li><a href="#channels">少儿动漫频道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">今日节目指南</a></li>
+          <li><a href="#methods">观看方式说明</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#community">观众评论反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务信息</h4>
+        <ul>
+          <li>更新日期：2026年12月3日</li>
+          <li>适配设备：电视 / 电脑 / 手机</li>
+          <li>画质支持：720P / 1080P / 4K</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 88免费电视网在线 · 高清免费电视在线观看与节目指南</span>
+      <span>页面内容仅供参考，节目排播以实际播出为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button id="toTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+  <button id="shareBtn" type="button" aria-label="分享页面" title="分享页面">⇪</button>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close" id="reportClose" type="button" aria-label="关闭反馈窗口">✕</button>
+    <h3 id="reportTitle">问题反馈</h3>
+    <p style="font-size:.9rem;color:var(--ink-soft)">请描述你遇到的问题，例如频道信息有误、节目时间不符或页面显示异常。</p>
+    <textarea id="reportText" placeholder="请输入反馈内容"></textarea>
+    <input id="reportContact" type="text" placeholder="联系方式（选填）">
+    <button class="btn btn-primary" id="reportSubmit" type="button" style="background:var(--brand);color:#fff;box-shadow:none">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('nav.primary a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 频道搜索与标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#channelGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyState = document.getElementById('emptyState');
+  var countNum = document.getElementById('countNum');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var kwOk = (kw === '') || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    countNum.textContent = visible;
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){ applyFilter(); showToast('已按关键词筛选频道'); });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ applyFilter(); } });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? (base + 1) : base;
+      if(on){ showToast('感谢你的点赞'); }
+    });
+  });
+
+  /* 收藏状态切换 */
+  var favCount = 0;
+  document.querySelectorAll('.mini-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      if(on){
+        btn.textContent = '★ 已收藏';
+        favCount++;
+      } else {
+        btn.textContent = '☆ 收藏';
+        favCount = Math.max(0, favCount - 1);
+      }
+      showToast(on ? '已收藏该频道，下次访问将优先展示' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var toggleComment = document.getElementById('toggleComment');
+  var commentPanel = document.getElementById('commentPanel');
+  toggleComment.addEventListener('click', function(){
+    var show = commentPanel.hasAttribute('hidden');
+    if(show){
+      commentPanel.removeAttribute('hidden');
+      toggleComment.textContent = '收起观众评论';
+      toggleComment.setAttribute('aria-expanded','true');
+    } else {
+      commentPanel.setAttribute('hidden','');
+      toggleComment.textContent = '展开观众评论';
+      toggleComment.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'88免费电视网在线', text:'高清免费电视在线观看与节目指南', url: window.location.href})
+        .then(function(){ showToast('分享已完成'); })
+        .catch(function(){ showToast('已取消分享，可复制链接手动分享'); });
+    } else {
+      showToast('可点击“复制本页链接”后分享给家人朋友');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var reportModal = document.getElementById('reportModal');
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    reportModal.classList.add('open');
+    document.getElementById('reportText').focus();
+  });
+  document.getElementById('reportClose').addEventListener('click', function(){
+    reportModal.classList.remove('open');
+  });
+  reportModal.addEventListener('click', function(e){
+    if(e.target === reportModal){ reportModal.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && reportModal.classList.contains('open')){
+      reportModal.classList.remove('open');
+    }
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var t = document.getElementById('reportText').value.trim();
+    if(t.length < 5){
+      showToast('反馈内容请不少于 5 个字');
+      return;
+    }
+    reportModal.classList.remove('open');
+    document.getElementById('reportText').value = '';
+    document.getElementById('reportContact').value = '';
+    showToast('反馈已提交，感谢你帮助改进页面');
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航滚动高亮 */
+  var sections = ['top','channels','guide','methods','faq','community'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.primary a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 130;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos){ current = id; }
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "88免费电视网在线",
+  "alternateName": "88免费电视网",
+  "url": "https://www.example.com/",
+  "description": "88免费电视网在线提供高清免费电视在线观看与节目指南，覆盖新闻、体育、影视、少儿、纪录与综合娱乐频道。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "88免费电视网在线",
+    "url": "https://www.example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+
+</body>
+</html>
